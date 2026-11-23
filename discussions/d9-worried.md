@@ -3,7 +3,7 @@
 **Session 24 · Thu Nov 19 · week 13 · 25 minutes in class · think–pair–share**
 
 > **Before class:** read the assigned source (posted on Brightspace) and the background below.
-> **After class:** one paragraph, 150–250 words, due **Sat Nov 21, 11:59 p.m.** — see
+> **After class:** one paragraph, 150–250 words, due **Thu Dec 3, 11:59 p.m.** (moved from Nov 21) — see
 > [participation.md](participation.md).
 
 ## Background
@@ -268,7 +268,7 @@ The second half of today's session turns to neural-network verification. Its pro
 
 ## What you submit
 
-One paragraph, 150–250 words, by **Sat Nov 21, 11:59 p.m.**, to the `D9` assignment folder on
+One paragraph, 150–250 words, by **Thu Dec 3, 11:59 p.m.** (moved from Nov 21), to the `D9` assignment folder on
 Brightspace. Answer three things: where you landed and why, what the strongest argument against you
 was, and what would change your mind. Scored 0–2; lowest of the nine is dropped. Full details and
 the rubric are in [participation.md](participation.md).
