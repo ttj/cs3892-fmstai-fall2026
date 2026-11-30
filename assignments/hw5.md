@@ -22,11 +22,14 @@ installs the tools and runs everything in Colab. Each starter runs as it is, wit
 where your work goes.
 
 **What you need, and when you get it.**
-- **Thursday Nov 19** covers **every graded part (1, 2, 4 and 5)**: robustness as a formal query,
-  VNN-LIB, IBP and CROWN bounds, complete vs incomplete, and checking an LLM-written VNN-LIB file.
-  There is no class Thanksgiving week, so everything you need is taught before the break.
-- **Tuesday Dec 1** goes deeper (the exact MILP verifier, real tools and VNN-COMP, what "verified"
-  and "timeout" mean at scale) and covers the optional **Part 3**. Bring HW5 questions.
+- **Thursday Nov 19** covered robustness as a formal property, the four answers a verifier can
+  give, IBP and CROWN bounds, and branch and bound.
+- **Tuesday Dec 1** covers the rest of what the graded parts need: what a VNN-LIB file says, the exact
+  MILP verifier and its time limit (Part 1), the ε frontier (Part 2), what α-CROWN tunes (Part 4),
+  and checking an LLM-written VNN-LIB file (Part 5). Bring HW5 questions.
+
+> **Corrected Mon Nov 30:** an earlier version said every graded part was covered on Nov 19. The
+> questions, the points and the due date have not changed.
 
 This is deliberately the lightest homework: the final projects land the same week.
 
@@ -141,7 +144,7 @@ when Parts 1, 2 and 5 are *ok* (Part 3 is optional).
 
 ## Part 3 — Two verifiers on the same queries  *(optional, ungraded)*
 
-Not graded since Nov 16. It is the comparison session 25 is built on.
+Not graded since Nov 16. Session 25's backup slides cover this comparison.
 
 1. Run `python3 part3_compare.py`: CROWN and the MILP on 30 queries (10 images × 3 values of ε).
    Of the queries where CROWN says "unknown", how many does the MILP verify, and how many does it

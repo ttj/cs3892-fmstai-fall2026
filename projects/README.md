@@ -53,14 +53,14 @@ contributed equally" is not a responsibility breakdown.
 | Proposal report | 5% | **Tue Sep 29, 11:00 a.m.** | 1–3 pages |
 | Lightning-talk slides | — | **Tue Sep 29, 11:00 a.m.** | 5–7 slides, presented in class that day |
 | Milestone (presentation + running artifact) | 10% | **Tue Nov 17, 11:00 a.m.** | ~8 slides, about 8 min, **live tool demo** |
-| **Showcase poster or video file** | see below | **Thu Dec 3** | printable poster file, or a short video |
-| Final (report + presentation + demo + artifacts) | 35% | talks **Tue Dec 8 / Thu Dec 10**; report + repository **Fri Dec 18** | 6–10 pages + ~15 min + repository — [requirements](final.md) |
+| **Showcase poster or video file** | see below | **Thu Dec 3, 11:00 a.m.** | printable poster file, or a short video |
+| Final (report + presentation + demo + artifacts) | 35% | talks **Tue Dec 8 / Thu Dec 10**; report + repository **Fri Dec 18** | 6–10 pages + 12 min + repository — [requirements](final.md) |
 
 Exact dates are on the [course schedule](../schedule/schedule.md).
 
-### The Showcase poster — Thursday December 3
+### The Showcase poster — Thursday December 3, 11:00 a.m.
 
-**Every undergraduate team must produce a poster file (or a short video) by Thursday December 3.**
+**Every undergraduate team must produce a poster file (or a short video) by Thursday December 3 at 11:00 a.m.**
 This holds whether or not anyone on your team is using the course for Immersion, and whether or not
 you present at the Showcase — it is part of the final deliverable. Graduate teams are encouraged to
 produce one but are not required to.
@@ -148,7 +148,7 @@ components clearly delineated) · implementation · evaluation with quantitative
 related work · threats to validity · conclusions and future work · responsibility breakdown ·
 **AI-use disclosure**.
 
-**Presentation.** ~15 minutes plus questions, in class on Tue Dec 8 or Thu Dec 10; slides due 11:00 a.m.
+**Presentation.** 12 minutes plus 4 for questions, in class on Tue Dec 8 or Thu Dec 10; slides due 11:00 a.m.
 on the day you present. The full requirements are in [final.md](final.md).
 
 **Demo.** Required. Live if possible, recorded if not. Something must actually run.

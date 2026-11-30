@@ -42,7 +42,7 @@ Topics may shift by a session; **deadlines will not move without notice on Brigh
 | — | Thu Nov 26 | | **Thanksgiving — no class** | |
 | 25 | Tue Dec 1 | 10 · NN verification | **Neural network verification II.** Tools and results: α,β-CROWN, NNV, n2v, NeuralSAT, PyRAT, Marabou. VNN-COMP 2026 as a live dataset. What "verified" and "timeout" mean; an LLM writing VNN-LIB. Scaling limits, stated honestly. Certification practice in aviation. | |
 | 26 | Thu Dec 3 | 9 · AI4FM | **AI for formal methods.** Autoformalization: English → LTL, → SMV, → ACSL, → Lean, and how far semantic correctness lags syntactic. LLM proof search with Lean as the checker. **The soundness gap:** a machine-checked proof of a machine-generated formalization certifies only that the two agree. | **HW5 due Fri Dec 4** |
-| 27 | Tue Dec 8 | Project | **Final project presentations I.** ~15 min per team plus questions. | |
+| 27 | Tue Dec 8 | Project | **Final project presentations I.** 12 min per team plus 4 for questions. | |
 | 28 | Thu Dec 10 | Project | **Final project presentations II.** Course wrap-up. *Last day of classes.* | |
 
 **Thu Dec 10, 5:00–7:00 p.m. — CS Immersion Showcase**, Adams Atrium, Featheringill Hall

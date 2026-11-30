@@ -70,7 +70,7 @@ that quietly reframes the question so the result looks positive cannot.
 
 | Criterion | Pts | What full marks looks like |
 |---|---:|---|
-| Structure and clarity | 3 | ~15 minutes, well paced, the audience knows what you did and why by minute three. |
+| Structure and clarity | 3 | 12 minutes, well paced, the audience knows what you did and why by minute three. |
 | **Demo** | 3 | Something runs. Live if possible; recorded is acceptable. A demo that shows the *verifier*, not just the model, scores highest. |
 | Technical accuracy | 2 | Claims are precise. "Verified" and "tested" are not used interchangeably. |
 | Handling questions | 1 | You can say "we don't know" and mean it. |

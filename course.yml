@@ -192,7 +192,8 @@ discussions:
     session: 24
     date: "Thu Nov 19"
     week: 13
-    due: "Sat Nov 21"
+    due: "Thu Dec 3"   # moved Nov 23 from Sat Nov 21 (his call)
+    note: "Due Thu Dec 3 instead of two days after class: the Nov 19 discussion was cut short and is recapped on Dec 1."
     short: "Should we be worried about AI alignment and AI safety?"
     question: "Should we be worried about AI alignment and AI safety?"
     title: "Should we be worried about AI alignment and AI safety?"

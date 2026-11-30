@@ -10,7 +10,7 @@ Brightspace → Assignments → *Project final submission — report and artifac
 
 | What | When |
 |---|---|
-| **Showcase poster file** (undergraduate teams; its own folder) | **Thu Dec 3, 11:59 p.m.**, not extendable |
+| **Showcase poster file** (undergraduate teams; its own folder) | **Thu Dec 3, 11:00 a.m.** (changed Nov 30 from 11:59 p.m.), not extendable |
 | **Monitor and power reservation** for the Showcase (one per team, if you want either) | **Mon Dec 7** (form link in the Brightspace announcement) |
 | **Presentation slides**, one PDF, to the final folder | **11:00 a.m. on the day you present**, before class |
 | **Presentation and live demo**, in class | **Tue Dec 8 or Thu Dec 10** (the order will be announced) |
@@ -19,7 +19,7 @@ Brightspace → Assignments → *Project final submission — report and artifac
 Put the **repository link** and the **commit you want graded** on the report's first page and on
 your title slide. Late days do not apply to project deliverables.
 
-## The presentation: about 15 minutes, then questions
+## The presentation: 12 minutes, then 4 minutes of questions
 
 - **What you did and why, by minute three**, then the approach, the evaluation, and what you learned.
 - **A demo, required.** Your verifier, or the formal-methods tool your project depends on, runs on
