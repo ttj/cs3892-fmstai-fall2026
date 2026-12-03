@@ -41,9 +41,9 @@ Topics may shift by a session; **deadlines will not move without notice on Brigh
 | — | Tue Nov 24 | | **Thanksgiving — no class** | |
 | — | Thu Nov 26 | | **Thanksgiving — no class** | |
 | 25 | Tue Dec 1 | 10 · NN verification | **Neural network verification II.** Tools and results: α,β-CROWN, NNV, n2v, NeuralSAT, PyRAT, Marabou. VNN-COMP 2026 as a live dataset. What "verified" and "timeout" mean; an LLM writing VNN-LIB. Scaling limits, stated honestly. Certification practice in aviation. | |
-| 26 | Thu Dec 3 | 9 · AI4FM | **AI for formal methods.** Autoformalization: English → LTL, → SMV, → ACSL, → Lean, and how far semantic correctness lags syntactic. LLM proof search with Lean as the checker. **The soundness gap:** a machine-checked proof of a machine-generated formalization certifies only that the two agree. | **HW5 due Fri Dec 4** |
+| 26 | Thu Dec 3 | 9 · AI4FM | **The course in review.** A student case study; the verification problem stated once more; each unit in a slide; what you should be able to do. AI for formal methods in one slide (the rest of its material is in the deck's backup slides). **Course evaluations in class.** | |
 | 27 | Tue Dec 8 | Project | **Final project presentations I.** 12 min per team plus 4 for questions. | |
-| 28 | Thu Dec 10 | Project | **Final project presentations II.** Course wrap-up. *Last day of classes.* | |
+| 28 | Thu Dec 10 | Project | **Final project presentations II.** Course wrap-up. *Last day of classes.* | **HW5 due (11:59 p.m.)** |
 
 **Thu Dec 10, 5:00–7:00 p.m. — CS Immersion Showcase**, Adams Atrium, Featheringill Hall
 **[confirm]**. Required for students using this course for the CS project or Immersion
@@ -94,7 +94,7 @@ verify what we cannot specify" is that lecture's question, not a digression from
 | Quiz 5 — program analysis and Lean basics | — | Tue Nov 10 |
 | HW4 — interactive theorem proving (Lean 4) | Tue Nov 3 | **Thu Nov 12** |
 | **Project milestone** + live demo | — | **Tue Nov 17, 11:00 a.m.** |
-| HW5 — neural network verification | Thu Nov 19 | **Fri Dec 4** |
+| HW5 — neural network verification | Thu Nov 19 | **Thu Dec 10** |
 | **Final presentations** | — | **Tue Dec 8 / Thu Dec 10** |
 | **Final report, demo, artifacts** | — | **Finals period** |
 
@@ -134,4 +134,4 @@ day — before the class that uses the material. Lowest of the five is dropped.
 - **Lean gets three sessions** (two of Lean, one of Cslib). It is the steepest part of the course.
 - **The last two weeks are compressed.** NN verification gets two sessions and HW5 is deliberately
   the lightest homework, because final projects are landing at the same time. NN verification comes
-  before AI4FM this term so that HW5 (out Nov 19) is due Fri Dec 4, before the final presentations.
+  before AI4FM this term. HW5 (out Nov 19) is due Thu Dec 10 (moved on Dec 1 from Fri Dec 4).

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Out** | Thursday, November 19 |
-| **Due** | **Friday, December 4, 11:59 p.m. US Central** |
+| **Due** | **Thursday, December 10, 11:59 p.m. US Central** (changed Dec 1 from Friday, December 4) |
 | **Weight** | 4% of the course grade: Parts 1, 2, 4 and 5, 80 points, scaled to 100. Part 3 is optional and ungraded |
 | **Tools** | auto_LiRPA (IBP, CROWN, α-CROWN), an exact MILP encoding solved by HiGHS, a PGD attack; VNN-LIB |
 | **Zero-install path** | the HW5 notebook in Google Colab |
@@ -29,7 +29,9 @@ where your work goes.
   and checking an LLM-written VNN-LIB file (Part 5). Bring HW5 questions.
 
 > **Corrected Mon Nov 30:** an earlier version said every graded part was covered on Nov 19. The
-> questions, the points and the due date have not changed.
+> questions and the points have not changed.
+>
+> **Changed Tue Dec 1:** HW5 is now due **Thursday, December 10, 11:59 p.m.** (it was Friday, December 4).
 
 This is deliberately the lightest homework: the final projects land the same week.
 
